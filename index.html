@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Travel Blog – Khám phá thế giới</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#destinations">Điểm đến</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="slider">
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80" alt="Bãi biển">
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1350&q=80" alt="Núi">
+    </div>
+  </section>
+
+  <section id="destinations">
+    <h2>Điểm đến nổi bật</h2>
+    <input type="text" id="search" placeholder="Tìm điểm đến...">
+    <div class="cards">
+      <div class="card">
+        <img src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/474000/474240-Left-Bank-Paris.jpg?impolicy=fcrop&w=1040&h=580&q=mediumHigh" alt="Paris">
+        <h3>Paris</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1549693578-d683be217e58?auto=format&fit=crop&w=800&q=80" alt="Tokyo">
+        <h3>Tokyo</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80" alt="New York">
+        <h3>New York</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Liên hệ</h2>
+    <form>
+      <input type="text" placeholder="Tên" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Tin nhắn"></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Travel Blog</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
